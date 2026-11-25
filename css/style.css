@@ -15,7 +15,7 @@ header {
     padding: 15px;
     height: 150px;
     width: 100%;
-    background-color: black;
+    background-color: rgb(0, 0, 0);
     color: white;
     z-index: 10;
     position: sticky;
@@ -35,6 +35,11 @@ header ul {
     margin-right: 20px;
 }
 
+header li:hover {
+    color: red;
+    cursor: pointer;
+}
+
 .hero {
     background-image: url(../img/Hero.png);
     background-size: cover;
@@ -42,25 +47,88 @@ header ul {
 
 .hero-container {
     width: 1170px;
-    background-color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(0, 0, 0, 0.6);
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 30px;
+    gap: 80px;
     color: white;
     padding: 50px 10px;
 }
 
-.hero-container h1 {
+h1 {
     font-size: 50px;
 }
 
-.hero-container h3 {
+h3 {
     font-size: 30px;
 }
 
-.hero-container p {
-    font-size: 15px;
+p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn {
+    background-color: rgb(139, 0, 0);
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 5px 3px rgb(255, 0, 0);
+    font-size: 25px;
+    position: relative;
+    z-index: 3;
+}
+
+.btn:hover {
+    background-color: black;
+}
+
+.btn:active {
+    box-shadow: none;
+    top: 5px;
+    left: 3px;
+}
+
+.presentation {
+    background-color: darkred;
+    height: 810px;
+}
+
+.presentation-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1170px;
+    margin: 0 auto;
+    padding: 50px 10px;
+    color: white;
+    gap: 60px;
+}
+
+.presentation p {
+    margin: 0 50px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 30px;
+    z-index: 3
+}
+
+span {
+    color: gold;
+}
+
+.presentation img {
+    position: absolute;
+    z-index: 2;
+    opacity: 0.8;
+    height: 750px;
+    width: 100%;
 }
