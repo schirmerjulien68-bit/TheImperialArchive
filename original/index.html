@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>The Imperial Archive</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+  </head>
+  <body>
+    <header>
+      <a href="#home"><img class="logo" src="img/logo.png" alt="The Imperial Archive Logo"></a>
+      <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#universe">UNIVERSE</a></li>
+        <li><a href="#faction">FACTIONS</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </header>
+    <div class="hero" id="home">
+      <div class="hero-container">
+        <h1>IN THE GRIM DARKNESS OF THE FAR FUTURE, THERE IS ONLY WAR.</h1>
+        <h3>HUMANITY, XENOS, CHAOS, ALL ARE WAITING FOR YOU TO JOIN THE FIGHT.</h3>
+        <p>Choose your faction, assemble your army, arms you with some necessary tools and the basic rules for try your first game.</p>
+        <a class="btn" href="#faction">CHOOSE YOUR FACTION</a>
+      </div>
+    </div>
+    <div class="presentation" id="universe">
+      <div class="presentation-container">
+        <h1>Welcome to <span>War</span></h1>
+        <p><span>Warhammer 40,000 </span> is a dark science-fiction universe set in the distant future, where humanity and countless alien civilizations struggle for survival and dominance across the galaxy. In the 41st millennium, the galaxy is consumed by <span>endless war</span>, driven by conflicting ideologies, ancient rivalries, the pursuit of power, and the struggle for survival. Entire worlds are destroyed, civilizations rise and fall, and no faction is truly safe. In this grim universe, peace is almost impossible, and war is the only constant.</p>
+        <img src="img/presentation-bg.png">
+        <a class="btn" href="#faction">JOIN THE FIGHT</a>
+      </div>
+    </div>
+    <div class="faction" id="faction">
+      <div class="faction-container">
+        <h1>Factions</h1>
+        <p>Choose your side and rage war against your foes</p>
+        <div class="faction-card-container">
+          <div class="faction-card">
+            <img class="faction-card-img" src="img/faction-spacemarine.jpeg">
+            <div class="card-text">
+              <h4>Space Marines</h4>
+              <p>The ultimate warriors of the Imperium of Humanity. Geneticaly enhanced warriors armed with the best weapons, they know no fear.</p>
+              <a class="btn" href="https://www.warhammer.com/en-WW/shop/warhammer-40000/space-marines?srsltid=AY6E963hylBwc7tmahAlZL9gT2_84zNpLt48PcyPtqj_5NvTBOVOPyX7" target="_blank">Join</a>
+            </div>
+          </div>
+          <div class="faction-card">
+            <img class="faction-card-img" src="img/faction-astramilitarum.png">
+            <div class="card-text">
+              <h4>Astra Militarum</h4>
+              <p>The vast army of Man. Equipped with tanks, mortars, and all the tools necessary to decimate the foes of humanity, the Astra Militarum is on all the front.</p>
+              <a class="btn" href="https://www.warhammer.com/en-WW/shop/warhammer-40000/armies-of-the-imperium/astra-militarum" target="_blank">Join</a>
+            </div>
+          </div>
+          <div class="faction-card">
+            <img class="faction-card-img" src="img/faction-necron.png">
+            <div class="card-text">
+              <h4>Necrons</h4>
+              <p>The ancient race is awakening. With their bodies of living metal, they awake from an eon long slumber to claim the galaxy one more time.</p>
+              <a class="btn" href="https://www.warhammer.com/en-WW/shop/warhammer-40000/xenos-armies/necrons" target="_blank">Join</a>
+            </div>
+          </div>
+          <div class="faction-card">
+            <img class="faction-card-img" src="img/faction-chaos.jpeg">
+            <div class="card-text">
+              <h4>Chaos Space Marines</h4>
+              <p>Once proud warriors of the emperor, these space marines betrayed their vows to join the Chaos God of the Warp.</p>
+              <a class="btn" href="https://www.warhammer.com/en-WW/shop/warhammer-40000/armies-of-chaos/chaos-space-marines" target="_blank">Join</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="gallery" id="gallery">
+      <div class="gallery-container">
+        <h1>Battlefield Gallery</h1>
+        <div class="gallery-img-container">
+          <div class="bloc gallery-un">
+            <img src="img/Hero.png">
+          </div>
+          <div class="bloc gallery-deux">
+            <img src="img/faction-spacemarine.jpeg">
+            <img src="img/faction-chaos.jpeg">
+          </div>
+          <div class="bloc gallery-trois">
+            <img src="img/faction-astramilitarum.png">
+            <img src="img/faction-necron.png">
+          </div>
+          <div class="bloc gallery-quatre">
+            <img src="img/faction-xenos.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact" id="contact">
+      <div class="contact-container">
+        <h1>Join the Imperial Archive</h1>
+        <p>Begin your journey in the grim dark future of Warhammer with your new companions</p>
+        <div class="left">
+          <p>Three reasons to join us:</p>
+          <ol>
+            <li>Find other players</li>
+            <li>Discover new armies</li>
+            <li>Participate in community event</li>
+          </ol>
+        </div>
+        <form>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input class="name" id="name" name="name" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input class="email" id="email" name="email" placeholder="Enter your email" type="email">
+          </div>
+          <div class="form-group">
+            <label for="fav-faction">Favorite Faction</label>
+            <input class="fav-faction" id="fav-faction" name="fav-faction" placeholder="Enter your favorite faction">
+          </div>
+          <div class="form-group">
+            <label for="exp-lvl">Experience level</label>
+            <input class="exp-lvl" id="exp-lvl" name="exp-lvl" placeholder="Enter your experience level">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea class="message" id="message" name="message" placeholder="Enter your message"></textarea>
+          </div>
+          <button type="Submit">Send</button>
+        </form>
+      </div>
+    </div>
+    <footer>
+      <a href="#home"><img class="footer-logo" src="img/logo.png"></a>
+      <div class="newsletter">
+        <h2>Subscribe</h2>
+        <p>Get the latest news, promotions, hobby tips and more</p>
+        <input class="newsemail" id="newsemail" type="email" placeholder="Enter your email">
+      </div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#universe">Universe</a></li>
+        <li><a href="#faction">Factions</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </footer>
+  </body>
