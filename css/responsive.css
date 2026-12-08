@@ -1,0 +1,12 @@
+/* Tablette */
+
+@media (max-width: 1024px) {
+}
+
+/* Smartphone */
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+}
