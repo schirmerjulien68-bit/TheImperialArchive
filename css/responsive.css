@@ -6,7 +6,12 @@
 /* Smartphone */
 
 @media (max-width: 768px) {
+
     nav {
         display: none;
+    }
+
+    body {
+    background-color: red !important;
     }
 }
