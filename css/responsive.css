@@ -6,12 +6,66 @@
 /* Smartphone */
 
 @media (max-width: 768px) {
-
-    nav {
-        display: none;
+    h1 {
+        font-size: 25px;
     }
 
-    body {
-        background-color: red !important;
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .btn {
+        font-size: 17px;
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        position: static;
+    }
+
+    nav li {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 125px;
+    }
+
+    .hero-container {
+        gap: 20px;
+    }
+
+    .presentation-container {
+        gap: 20px;
+    }
+
+    .presentation-container p {
+        font-size: 15px;
+    }
+
+        .faction-card-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .faction-card .btn {
+        width: 100%;
+    }
+
+    .gallery-block {
+        width: 100%;
     }
 }
